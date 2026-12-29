@@ -1,0 +1,30 @@
+#include "Instructions.h"
+#include <iostream>
+#include <string>
+#include <cstdlib>
+#include <print>
+void perfect_heist_Main_Menu() {
+	std::string User_Choice;
+	std::println("Welcome to the Perfect Heist Game!");
+	std::println("Do you want to ");
+	std::println("1.start the game");
+	std::println("2.Go to Instructions");
+	std::println("3.Exit");
+	getline(std::cin, User_Choice);
+	if (User_Choice == "1" || User_Choice == "start the game") {
+		std::println("Starting the game...");
+		// Add code to start the game here
+	}
+	else if (User_Choice == "2" || User_Choice == "Go to Instructions" || User_Choice == "Instructions" || User_Choice == "instructions"){
+		perfect_heist_Instructions();
+	}
+	else if (User_Choice == "3" || User_Choice == "Exit" || User_Choice == "exit") {
+		std::println("Exiting the game. Goodbye!");
+		exit(0);
+	}
+	else {
+		std::println("Invalid choice. Please try again.");
+		perfect_heist_Main_Menu(); // Call the menu again for a valid choice
+	}
+	
+}

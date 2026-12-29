@@ -1,11 +1,13 @@
 // Game- The perfect heist.cpp : This file contains the 'main' function. Program execution begins and ends there.
 //
-
+#include "Main_Menu.h"
 #include <iostream>
+#include <string>
+#include <print>
 
 int main()
 {
-    std::cout << "Hello World!\n";
+    perfect_heist_Main_Menu();
 }
 
 // Run program: Ctrl + F5 or Debug > Start Without Debugging menu
