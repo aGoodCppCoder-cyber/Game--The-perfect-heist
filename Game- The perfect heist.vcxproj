@@ -142,10 +142,14 @@
     <ClCompile Include="Instructions.cpp" />
     <ClCompile Include="Main.cpp" />
     <ClCompile Include="Main_Menu.cpp" />
+    <ClCompile Include="Team.cpp" />
+    <ClCompile Include="Vanishing_Diamond_Details.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Instructions.h" />
     <ClInclude Include="Main_Menu.h" />
+    <ClInclude Include="Team.h" />
+    <ClInclude Include="Vanishing_Diamond_Details.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
