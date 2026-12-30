@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="Game- The perfect heist.vcxproj" />
+  <Project Path="Game- The perfect heist.vcxproj" Id="f6c3b670-9509-4fa4-83fb-5f95a6df9394" />
 </Solution>
