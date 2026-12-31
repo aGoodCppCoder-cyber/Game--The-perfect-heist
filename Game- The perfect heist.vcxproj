@@ -144,12 +144,14 @@
     <ClCompile Include="Main_Menu.cpp" />
     <ClCompile Include="Team.cpp" />
     <ClCompile Include="Vanishing_Diamond_Details.cpp" />
+    <ClCompile Include="Vanishing_Diamond_historial_records.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Instructions.h" />
     <ClInclude Include="Main_Menu.h" />
     <ClInclude Include="Team.h" />
     <ClInclude Include="Vanishing_Diamond_Details.h" />
+    <ClInclude Include="Vanishing_Diamond_historial_records.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

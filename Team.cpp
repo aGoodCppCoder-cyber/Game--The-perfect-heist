@@ -30,9 +30,11 @@ void displayTeamMembers(const std::vector<Team>& team_members) {
 }
 void Choose3TeamMembers(std::vector<Team>& team_members) {
 	displayTeamMembers(team_members);
-	std::println("Choose 3 team members by entering their names:");
+	std::println("Choose 3 team members by entering their names(Each character will have a different specialty that will affect the mission):");
 	std::string FirstChoice, SecondChoice, ThirdChoice;
-	std::cin >> FirstChoice >> SecondChoice >> ThirdChoice;
+	std::getline(std::cin, FirstChoice);
+	std::getline(std::cin, SecondChoice);
+	std::getline(std::cin, ThirdChoice);
 	if (FirstChoice == SecondChoice || FirstChoice == ThirdChoice || SecondChoice == ThirdChoice) {
 		std::println("You cannot choose the same member twice. Please try again.");
 		return;
@@ -50,29 +52,38 @@ void Choose3TeamMembers(std::vector<Team>& team_members) {
 		std::println("Invalid choice for the third member. Please try again.");
 		return;	
 	}
-	std::println(findMember(FirstChoice, SecondChoice, ThirdChoice).name + " has been selected for the mission.");
+	//std::println("{} has been selected for the mission.", findMember(FirstChoice, SecondChoice, ThirdChoice).name);
+	std::vector<Team> selected_members = { findMember(FirstChoice), findMember(SecondChoice), findMember(ThirdChoice) };
+	team_members.push_back(selected_members[0]);
+	team_members.push_back(selected_members[1]);
+	team_members.push_back(selected_members[2]);
+	std::println("{}, {} and {} has been selected for the mission.", selected_members[0].name, selected_members[1].name, selected_members[2].name);
 	}
+
 	//std::vector<Team> selected_members = {FirstChoice, SecondChoice, ThirdChoice };
-	Team findMember(const std::string & FirstChoice, const std::string & SecondChoice, const std::string & ThirdChoice) {
-		if (FirstChoice == "Victor" || SecondChoice == "Victor" || ThirdChoice == "Victor") {
+	Team findMember(const std::string & Choice) {
+		if (Choice == "Victor") {
 			return Victor;
 		}
-		else if (FirstChoice == "Sopia" || SecondChoice == "Sopia" || ThirdChoice == "Sopia") {
+		if (Choice == "Sopia") {
 			return Sopia;
 		}
-		else if (FirstChoice == "Danial" || SecondChoice == "Danial" || ThirdChoice == "Danial") {
+		if (Choice == "Danial") {
 			return Danial;
 		}
-		else if (FirstChoice == "Maya" || SecondChoice == "Maya" || ThirdChoice == "Maya") {
+		if (Choice == "Maya") {
 			return Maya;
 		}
-		else if (FirstChoice == "Alex" || SecondChoice == "Alex" || ThirdChoice == "Alex") {
+		if (Choice == "Alex") {
 			return Alex;
 		}
-		else if (FirstChoice == "Ryan" || SecondChoice == "Ryan" || ThirdChoice == "Ryan") {
+		if(Choice == "Ryan") {
 			return Ryan;
 		}
-		std::vector<Team> selected_members = { findMember(FirstChoice, SecondChoice, ThirdChoice) };
+
+		return Team{ "Unknown", 0, "None" }; // Return a default Team object if not found
+		
+
 	}
 
 

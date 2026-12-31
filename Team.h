@@ -7,10 +7,10 @@ struct Team {
     //int experience;
 	std::string specialty;
 };
-
+extern std::vector<Team > team_members;
 void displayTeamMembers(const std::vector<Team>& team_members);
 void Choose3TeamMembers(std::vector<Team>& team_members);
-Team findMember(const std::string& FirstChoice, const std::string& SecondChoice, const std::string& ThirdChoice);
+Team findMember(const std::string& Choice);
 
 
 

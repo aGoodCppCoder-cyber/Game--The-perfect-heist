@@ -4,7 +4,9 @@
 #include <cstdlib>
 #include <print>
 #include "Vanishing_Diamond_Details.h"
-
+#include "Main_Menu.h"
+#include "Team.h"
+//void displayTeamMembers(const std::vector<Team>& team_members);
 void perfect_heist_Main_Menu() {
 	std::string User_Choice;
 	std::println("Welcome to the Perfect Heist Game!");
@@ -16,6 +18,9 @@ void perfect_heist_Main_Menu() {
 	if (User_Choice == "1" || User_Choice == "start the game") {
 		std::println("Starting the game...");
 		Vanishing_Diamond_Details();
+		displayTeamMembers(team_members);
+		Choose3TeamMembers(team_members);
+
 
 
 	}
