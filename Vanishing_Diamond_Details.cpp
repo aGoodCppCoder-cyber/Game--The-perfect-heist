@@ -31,7 +31,7 @@ void StageOneMissingRecords() {
 	std::println("The situation: The museum claims the diamond was inspected recently, but another document contradicts that claim.");
 	std::println("You must gather more information and determine the truth behind the inconsistencies.");
 	std::string StartingChoice;
-	std::println("Do you want to:\n 1.Review historical records of the museum or 2.Interview museum staff for more information? or 3.Analyse the inspection reports?" );
+	std::println("Do you want to:\n 1.Review historical records of the museum \n 2.Interview museum staff for more information? \n 3.Analyse the inspection reports?" );
 	std::getline(std::cin, StartingChoice);
 	if (StartingChoice == "1" || StartingChoice == "Review historical records of the museum") {
 		std::println("You chose to review historical records of the museum.");
