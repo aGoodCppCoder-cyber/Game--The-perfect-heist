@@ -145,6 +145,7 @@
     <ClCompile Include="Team.cpp" />
     <ClCompile Include="Vanishing_Diamond_Details.cpp" />
     <ClCompile Include="Vanishing_Diamond_historial_records.cpp" />
+    <ClCompile Include="Vanishing_Diamond_Interrogation_choice.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Instructions.h" />
@@ -152,6 +153,7 @@
     <ClInclude Include="Team.h" />
     <ClInclude Include="Vanishing_Diamond_Details.h" />
     <ClInclude Include="Vanishing_Diamond_historial_records.h" />
+    <ClInclude Include="Vanishing_Diamond_Interrogation_choice.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

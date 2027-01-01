@@ -20,7 +20,11 @@ void perfect_heist_Main_Menu() {
 		Vanishing_Diamond_Details();
 		displayTeamMembers(team_members);
 		Choose3TeamMembers(team_members);
-
+		if (selected_members.size() != 3) {
+			std::println("You have not selected 3 team members for the mission. Please try again.");
+			Choose3TeamMembers(team_members);
+		}
+		StageOneMissingRecords();
 
 
 	}

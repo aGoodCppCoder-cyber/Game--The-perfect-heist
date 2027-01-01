@@ -33,6 +33,9 @@
     <ClCompile Include="Vanishing_Diamond_historial_records.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="Vanishing_Diamond_Interrogation_choice.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Instructions.h">
@@ -48,6 +51,9 @@
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="Vanishing_Diamond_historial_records.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Vanishing_Diamond_Interrogation_choice.h">
       <Filter>Header Files</Filter>
     </ClInclude>
   </ItemGroup>

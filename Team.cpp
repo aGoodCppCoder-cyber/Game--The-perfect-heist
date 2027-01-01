@@ -19,6 +19,8 @@ Team Alex{ "Alex",9, "Support" };
 Team Ryan{ "Ryan",7, "Observation" };
 
 std::vector<Team> team_members{ Victor, Sopia, Danial, Maya, Alex, Ryan };
+std::vector<Team> selected_members;// = { findMember(FirstChoice), findMember(SecondChoice), findMember(ThirdChoice) };
+
 
 void displayTeamMembers(const std::vector<Team>& team_members) {
 	std::println("Team Members:\n")	;
@@ -53,12 +55,19 @@ void Choose3TeamMembers(std::vector<Team>& team_members) {
 		return;	
 	}
 	//std::println("{} has been selected for the mission.", findMember(FirstChoice, SecondChoice, ThirdChoice).name);
-	std::vector<Team> selected_members = { findMember(FirstChoice), findMember(SecondChoice), findMember(ThirdChoice) };
+	selected_members = { findMember(FirstChoice), findMember(SecondChoice), findMember(ThirdChoice) };
 	team_members.push_back(selected_members[0]);
 	team_members.push_back(selected_members[1]);
 	team_members.push_back(selected_members[2]);
 	std::println("{}, {} and {} has been selected for the mission.", selected_members[0].name, selected_members[1].name, selected_members[2].name);
+	if (selected_members.size() == 3) {
+		std::println("You have successfully selected 3 team members for the mission.");
 	}
+	else {
+		std::println("You have not selected 3 team members for the mission. Please try again.");
+	}
+
+}
 
 	//std::vector<Team> selected_members = {FirstChoice, SecondChoice, ThirdChoice };
 	Team findMember(const std::string & Choice) {
