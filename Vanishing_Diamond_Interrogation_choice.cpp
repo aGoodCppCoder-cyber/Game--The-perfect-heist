@@ -6,9 +6,12 @@
 #include <vector>
 //Sam(The manager), Caelan(The security guard), Rowen(The Owner), Tom(The chairman)
 void InterrogationSam() {
+
 	std::println("You are interrogating Sam, the manager.");
-	std::println("Sam says: 'I was busy managing the museum and ensuring everything was in order. I didn't see anything unusual that day.'");
+
+	//std::println("Sam says: 'I was busy managing the museum and ensuring everything was in order. I didn't see anything unusual that day.'");
 	// Add more dialogue or logic for interrogating Sam
+
 }
 void InterrogateStaff() {
 	std::println("You have chosen to interrogate the museum staff for more information.");
